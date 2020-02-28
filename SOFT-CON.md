@@ -2,7 +2,7 @@
 
 *since MUP_R20160321*
 
-*wiki20161207*
+*wiki20200228*
 
 We have developed a novel SOFT-CON module to implement the input and output soft constraints into the LMI-based robust MPC design. As a result, we can design robust MPC subject to the soft constraints in effective and uer friendly way. 
 
@@ -32,12 +32,12 @@ where:
 
 ## Supported robust MPC design methods
 
-Here are listed currently supported robust MPC design methods (*this list is going to be extended soon*):
+Here are listed currently supported robust MPC design methods (*this list is going to be extended*):
 
 >* Kothare et al. (1996) - soft-con,
 >* Wan et al. (2003) - soft-con,
 >* Cao et al. (2005) - soft-con,
->* NSO and ACIS - soft-con,
+>* NSO and ACIS - soft-con.
 
 ## Reference
 
