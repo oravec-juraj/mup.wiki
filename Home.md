@@ -3,13 +3,13 @@
 
 *wiki20200228.1*
 
-## MUP Description:##
+## MUP Description
 
 MUP is MATLAB/Simulink toolbox for on-line robust MPC design in LMI-framework. MUP toolbox represents the effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependences are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
-## MUP Citation:##
+## MUP Citation
 
 MUP toolbox has been presented in American Control Conference, June 4-6 2014, in Portland, Oregon, USA:
 
@@ -35,21 +35,21 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 
 >}
 
-## MUP Disclaimer:##
+## MUP Disclaimer
 
 MUP toolbox is distributed under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl.html), but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. It is the user's responsibility in assessing the correctness of the theory and software implementation before putting it to use in their own research or exploiting the results commercially. We are, however, very happy to answer any questions and investigate any bug reports. 
 
-## MUP Localization:##
+## MUP Localization
 
 The software is recently localized into following languages:
 
 * English
 
-## MUP Compatibility:##
+## MUP Compatibility
 
 The toolbox has been created in MATLAB/Simulink programming environment. It can be run in MATLAB 2013a - Simulink v8.1 and newer.
 
-## MUP Installation:##
+## MUP Installation
 
 To install the toolbox in successful way, go through the following seven steps:
 
@@ -126,7 +126,7 @@ where
 
 Presentation about MUP Toolbox can be downloaded here [ [How2use_mup.pdf] ](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
 
-## Implemented RMPC methods:##
+## Implemented RMPC methods
 
 MATLAB/Simulink RMPC_BLOCK enables to compute on-line robust MPC control input for a given system state. The controller is designed based on the following robust MPC design approaches:
 
