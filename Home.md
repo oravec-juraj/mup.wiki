@@ -166,7 +166,7 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 
 >address = {Bratislava, Slovak Republic},
 
->url = {https://bitbucket.org/oravec/mup/wiki/},
+>url = {https://bitbucket.org/oravec/mup/wiki/}
 
 >}
 
