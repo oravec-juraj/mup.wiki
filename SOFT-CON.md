@@ -1,4 +1,4 @@
-# SOFT-CON Module#
+# SOFT-CON Module
 
 *since MUP_R20160321*
 
