@@ -1,7 +1,7 @@
 # MUP
 *r20161207* [ [changelog] ](https://bitbucket.org/oravec/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://bitbucket.org/oravec/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://bitbucket.org/oravec/mup/wiki/cli) [ [SOFT-CON] ](https://bitbucket.org/oravec/mup/wiki/SOFT-CON)
 
-*wiki20161207.1*
+*wiki20200228.1*
 
 ## MUP Description:##
 
@@ -31,7 +31,7 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 
 >address = {Portland, Oregon, USA},
 
->url = {https://bitbucket.org/oravec/mup/wiki/},
+>url = {https://bitbucket.org/oravec/mup/wiki/}
 
 >}
 
@@ -83,7 +83,7 @@ Then the output may looks like follow:
  No problems detected.
 ```
 
-## Problem to solve: ##
+## Problem to solve:
 
 The task is to find optimal robustly stabilizing state-feedback control law. The control inputs are computed using the gain matrix of state-feedback control law. This matrix is designed solving the semidefinite programming (SDP) of convex optimization problem. The problem is formulated using the linear matrix inequalities (LMI). The infinity prediction horizon is considered. The controlled process is described using the linear state-space system with parametric uncertainties in the discrete-time domain given by:
 
@@ -171,7 +171,7 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 >}
 
 
-## RMPC_BLOCK ##
+## RMPC_BLOCK
 [ [RMPC_BLOCK] ](https://bitbucket.org/oravec/mup/wiki/rmpc_block)
 
 We developed MATLAB/Simulink block RMPC_BLOCK that enables to design RMPC in efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
@@ -202,11 +202,11 @@ mup_rmpc_demo
 ```
 The more information can be found in wiki page [MUP and CLI](https://bitbucket.org/oravec/mup/wiki/cli).
 
-## SOFT-CON ##
+## SOFT-CON
 
 MUP toolbox has the module to implement LMI-based soft constraints on control inputs and system outputs. More information can be found using [SOFT-CON module homapge](https://bitbucket.org/oravec/mup/wiki/SOFT-CON).
 
-## Benchmarks ##
+## Benchmarks
 
 It is possible to implement the RMPC considering some benchmark uncertain systems:
 
