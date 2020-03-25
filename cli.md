@@ -3,7 +3,7 @@ r20160523 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog
 
 wiki20200325.1
 
-This page briefly explain how to use MUP in MATLAB Command Line Interface (CLI).
+This page briefly explains how to use MUP in MATLAB Command Line Interface (CLI).
 
 Presentation about MUP Toolbox and CLI can be downloaded here [ [How2use_mup.pdf] ](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
 
@@ -11,7 +11,7 @@ We will consider the case study of robust MPC design based on the RMPC_OPTIMIZER
 
 In general, the robust MPC design problem can be expanded into the following steps:
 
-step 1: define uncertain system,
+step 1: define the uncertain system,
 
 step 2: robust MPC setup,
 
@@ -23,9 +23,9 @@ step 5: closed-loop control performance,
 
 step 6: process the results.
 
-## Step 1: Define uncertain system
+## Step 1: Define the uncertain system
 
-Consider the following vertex representation of discrete-time state-space system with interval parametric uncertainties:
+Consider the following vertex representation of the discrete-time state-space system with interval parametric uncertainties:
 
 ```
 %% Step 1:Define Uncertain System
@@ -78,7 +78,7 @@ u_max = [10];
 x_max = [10;10];
 ```
 
-Next we set the quadratic quality criterion weighting matrices of system states and inputs, respectively:
+Next, we set the quadratic quality criterion weighting matrices of system states and inputs, respectively:
 
 ```
 %% Cost Function Weight Matrices
@@ -88,7 +88,7 @@ Wu = eye(1);
 
 We considered the diagonal matrices with entries 1 on principal diagonal.
 
-Alternatively, except of previous commands in Stpes 1 and 2, you can load the benchmark system, e.g., one of the *Cuzzola et al. (2002)*:
+Alternatively, except for previous commands in Steps 1 and 2, you can load the benchmark system, e.g., one of the *Cuzzola et al. (2002)*:
 ```
 benchmark_cuzzola % Load benchmark system
 mup_expand_rmpc_block_ws % Expand its variables
@@ -177,7 +177,7 @@ mup_sdp
 
 ## Step 4: RMPC_OPTIMIZER Design
 
-In this step we need to construct the gain matrix of the closed-loop control law. The designed controller will be used to evaluate the state feedback control law in each control step. In this step we construct the controller RMPC_OPTMIZER based on the function YALMIP/OPTMIZER by typing:
+In this step, we need to construct the gain matrix of the closed-loop control law. The designed controller will be used to evaluate the state feedback control law in each control step. In this step we construct the controller RMPC_OPTMIZER based on the function YALMIP/OPTIMIZER by typing:
 
 ```
 %% Step 4: RMPC_OPTIMIZER Design
@@ -189,9 +189,9 @@ mup_rmpc_opt
 
 ## Step 5: Closed-loop Control Performance
 
-In this step we manage the closed-loop control setup.
+In this step, we manage the closed-loop control setup.
 
-We consider the 10 control steps, i.e. nk=10 and we want to evaluate the control performance. We initialize the cycle FOR for all the vertex systems in cyckle, i.e. vtx = 1 : nv:
+We consider the 10 control steps, i.e. nk=10 and we want to evaluate the control performance. We initialize the cycle FOR for all the vertex systems in the cycle, i.e. vtx = 1 : nv:
 
 ```
 %% Step 5: Closed-loop Control Performance
@@ -306,10 +306,10 @@ Finally, we can plot the obtained simulation results:
 temp = rmpc_plot(data);
 ```
 
-The whole DEMO can be find next, or can be simply downloaded [[download](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/mup_rmpc_demo.m)]:
+The whole DEMO can be found next, or can be simply downloaded [[download](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/mup_rmpc_demo.m)]:
 
 ```
-%% Step 1: Define Uncertain System
+%% Step 1: Define the Uncertain System
 
 % 1st Vertex
 A{1,1} = [0.93, 0.51; 0.38, 0.83];
@@ -339,7 +339,7 @@ x_max = [10;10];
 Wx = eye(2);
 Wu = eye(1);
 
-%% Alternatively, except of Stpes 1,2, you can load the benchmark system here
+%% Alternatively, except for Steps 1,2, you can load the benchmark system here
 % benchmark_cuzzola % Load benchmark system
 % mup_expand_rmpc_block_ws % Expand its variables
 
