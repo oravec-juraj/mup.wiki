@@ -4,7 +4,7 @@ r20150616 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog
 
 wiki20200325.1
 
-This page briefly describes the MATLAB/Siumulink block RMPC_BLOCK for RMPC design in efficient and user-friendly way.
+This page briefly describes the MATLAB/Simulink block RMPC_BLOCK for RMPC design in an efficient and user-friendly way.
 
 ## RMPC_BLOCK Initialization:
 
@@ -67,14 +67,14 @@ where the last five methods represent our alternative robust MPC design approach
 
 
 * Feasibility Check: check (enable) / uncheck (disable)- serves to evaluate the feasibility check of solved SDP problem of robust MPC design.
-* Feasibility Tolerance: [real number is requires] - this parameter is relevant just in the case, when "Feasibility Check" is set to the choice "enable". The value of parameter serves to determine whether the found solution is feasible or not.
+* Feasibility Tolerance: [real number is required] - this parameter is relevant just in the case when "Feasibility Check" is set to the choice "enable". The value of parameter serves to determine whether the found solution is feasible or not.
 * Initial Conditions of System States: x0: [real-valued Nx-dimensional vector is required] - vector of initial conditions of the controlled system.
-* System State Matrix: A: [real-valued Nx-dimensional square matrix of MATLAB-class "cell-array" is required] - the linear state-space model state matrix A of MATLAB-class "cell-array", where each cell represent the uncertain system vertex. The last vertex stands for nominal system matrix, when considered.
-* System Input Matrix: B: [real-valued (Nx)-times-(Nu)-dimensional matrix of MATLAB-class "cell-array" is required] - the linear state-space model input matrix B of MATLAB-class "cell-array", where each cell represent the uncertain system vertex. The last vertex stands for nominal system matrix, when considered.
-* System Output Matrix: C: [real-valued Ny-dimensional square matrix of MATLAB-class "cell-array" is required] - the linear state-space model output matrix C of MATLAB-class "cell-array", where each cell represent the uncertain system vertex. The last vertex stands for nominal system matrix, when considered.
+* System State Matrix: A: [real-valued Nx-dimensional square matrix of MATLAB-class "cell-array" is required] - the linear state-space model state matrix A of MATLAB-class "cell-array", where each cell represents the uncertain system vertex. The last vertex stands for nominal system matrix when considered.
+* System Input Matrix: B: [real-valued (Nx)-times-(Nu)-dimensional matrix of MATLAB-class "cell-array" is required] - the linear state-space model input matrix B of MATLAB-class "cell-array", where each cell represent the uncertain system vertex. The last vertex stands for nominal system matrix when considered.
+* System Output Matrix: C: [real-valued Ny-dimensional square matrix of MATLAB-class "cell-array" is required] - the linear state-space model output matrix C of MATLAB-class "cell-array", where each cell represents the uncertain system vertex. The last vertex stands for nominal system matrix when considered.
 * Sampling Time: Ts: [real number is required] - sampling time of discrete-time control.
-* Cost Function Weight of Inputs: Wu: [positively-semidefinite real-valued Nu-dimensional square matrix is required] - the weight matrix of system inputs of quadratic cost function.
-* Cost Function Weight of States: Wx: [positively-defined real-valued Nx-dimensional square matrix is required] - the weight matrix of system states of quadratic cost function.
+* Cost Function Weight of Inputs: Wu: [positively-semidefinite real-valued Nu-dimensional square matrix is required] - the weight matrix of system inputs of the quadratic cost function.
+* Cost Function Weight of States: Wx: [positively-defined real-valued Nx-dimensional square matrix is required] - the weight matrix of system states of the quadratic cost function.
 * Symmetric Constraints on Control Input: u_max: [real-valued Nu-dimensional vector is required] - symmetric constraints on the control inputs. Empty vector stands for unconstrained control inputs.
 * Symmetric Constraints on System Outputs: y_max: [real-valued Ny-dimensional vector is required] - symmetric constraints on the system outputs. Empty vector stands for unconstrained control outputs.
 * Parameters: [format depends on chosen Robust MPC Approach] - additional robust MPC tuning parameters.
@@ -106,14 +106,14 @@ According to the considered state feedback control law (see the section RMPC BLO
 
 ## RMPC_BLOCK Outputs:
 
-There is the list of RMPC_BLOCK outputs:
+There is a list of RMPC_BLOCK outputs:
 
 * control inputs: u(t): returns computed control inputs.
 * cost: J(0 -> t): returns evaluated current cost function value.
 * feasibility: -1/0/1 - feasibility check returns value -1 when not evaluated, 0 when the SDP was found infeasible, and 1 when SDP was feasible.
-* controller: returns vector of the parameters of state feedback controller gain matrix.
-* gamma: returns current value of optimizer GAMMA.
-* solver_time: if feasibility check is enabled, then returns current value of solver-time, otherwise returns -1.
+* controller: returns a vector of the parameters of state feedback controller gain matrix.
+* gamma: returns the current value of optimizer GAMMA.
+* solver_time: if feasibility check is enabled, then returns the current value of solver-time, otherwise returns -1.
 * counter: returns value current control step.
 
 Presentation about MUP Toolbox and RMPC_BLOCK can be downloaded here [ [How2use_mup.pdf] ](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
@@ -126,4 +126,4 @@ You can type:
 ```
 mup_rmpcblock_demo
 ```
-to run demo of robust MPC design using the MATLAB/Simulink block RMPC_BLOCK.
+to run a demo of robust MPC design using the MATLAB/Simulink block RMPC_BLOCK.
