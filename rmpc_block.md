@@ -1,8 +1,8 @@
 # RMPC_BLOCK
 
-r20150616 [ [Home] ](https://bitbucket.org/oravec/mup/wiki/Home) [ [changelog] ](https://bitbucket.org/oravec/mup/wiki/changelog)
+r20150616 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
 
-wiki20161207.1
+wiki20200325.1
 
 This page briefly describes the MATLAB/Siumulink block RMPC_BLOCK for RMPC design in efficient and user-friendly way.
 
@@ -61,7 +61,7 @@ where the last five methods represent our alternative robust MPC design approach
 
 >address = {Bratislava, Slovak Republic},
 
->url = {https://bitbucket.org/oravec/mup/wiki/}
+>url = {https://github.com/oravec-juraj/mup/wiki/}
 
 >}
 
