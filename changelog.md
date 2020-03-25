@@ -1,15 +1,15 @@
-[ [HomeWiki] ](https://bitbucket.org/oravec/mup/wiki/Home)
+[ [HomeWiki] ](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ## changelog revision:
-*wiki20160527.1*
+*wiki20200325.1*
 
 We recommend you to use the up-to-date version of MUP toolbox.
-Therefore, install the current version from [download-page](https://bitbucket.org/oravec/mup/downloads), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
+Therefore, install the current version from [download-page](https://github.com/oravec-juraj/mup/downloads), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
 ```
 tbxmanager update mup
 ```
 
-# [ MUP r20161207](https://bitbucket.org/oravec/mup/wiki/Home)
+# [ MUP r20161207](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ### fixed bugs:
 * fixed bug in robust MPC design using RMPC_BLOCK, when no soft-constraints are considered.
@@ -18,7 +18,7 @@ tbxmanager update mup
 ### known bugs and limitations:
 *none*
 
-# [ MUP r20160529](https://bitbucket.org/oravec/mup/wiki/MUP_r20160529)
+# [ MUP r20160529](https://github.com/oravec-juraj/mup/wiki/MUP_r20160529)
 
 ### fixed bugs:
 * fixed bug in robust MPC design DEMO using CLI.
@@ -27,9 +27,9 @@ tbxmanager update mup
 * bug in robust MPC design using RMPC_BLOCK, when no soft-constraints are considered. Fixed in: MUP r20161207.
 * bug in robust MPC design SOFT-CON DEMO using RMPC_BLOCK. Fixed in: MUP r20161207.
 
-# [ MUP r20160321](https://bitbucket.org/oravec/mup/wiki/MUP_r20160321)
+# [ MUP r20160321](https://github.com/oravec-juraj/mup/wiki/MUP_r20160321)
 ### improvements/changes:
-* introduced novel [SOFT-CON](https://bitbucket.org/oravec/mup/wiki/SOFT-CON) module to implement LMI-based soft constraints on control inputs and system outputs. Currently supported soft-constrained RMPC design methods:
+* introduced novel [SOFT-CON](https://github.com/oravec-juraj/mup/wiki/SOFT-CON) module to implement LMI-based soft constraints on control inputs and system outputs. Currently supported soft-constrained RMPC design methods:
 >* Kothare et al. (1996) - soft-con,
 >* Wan et al. (2003) - soft-con,
 >* Cao et al. (2005) - soft-con,
@@ -42,7 +42,7 @@ tbxmanager update mup
 * bug in robust MPC design DEMO using CLI.
 Fixed in: MUP r20160529.
 
-# [ MUP r20160219](https://bitbucket.org/oravec/mup/wiki/MUP_r20160219)
+# [ MUP r20160219](https://github.com/oravec-juraj/mup/wiki/MUP_r20160219)
 ### improvements/changes:
 * updated list of supported SDP solvers based on the list of YALMIP-supported SDP solvers.
 * extended features of RMPC block:
@@ -62,7 +62,7 @@ Fixed in: MUP r20160529.
 ### known bugs and limitations:
 *none*
 
-# [ MUP r20151026](https://bitbucket.org/oravec/mup/wiki/MUP_r20151026)
+# [ MUP r20151026](https://github.com/oravec-juraj/mup/wiki/MUP_r20151026)
 
 ### improvements/changes:
 * rebuild to take into account symmetric output constraints "y_max" instead of state constraints "x_max"
@@ -87,7 +87,7 @@ Fixed in: MUP r20160529.
 * when run *mup_rmpc_demo* considering the unconstrained control input, then MUP toolbox may crash during control input saturation. Fixed in MUP r20160211.
 * when plot RMPC trajectories using *rmpc_plot* then MUP toolbox may crash. Fixed in MUP r20160211.
 
-# [ MUP r20150617](https://bitbucket.org/oravec/mup/wiki/MUP_r20150617)
+# [ MUP r20150617](https://github.com/oravec-juraj/mup/wiki/MUP_r20150617)
 
 ### improvements/changes:
 * extended list of available "Robust MPC Approach":
@@ -105,7 +105,7 @@ Fixed in: MUP r20160529.
 * fixed bug in *sdp_huang*, there was missing the constraint: GAMMA - GAMMA_S > 0.
 * fixed bug in *sdp_zhang*, there was incorrect index in SDLF assign.
 
-# [ MUP v20150202](https://bitbucket.org/oravec/mup/wiki/MUP_v20150202)
+# [ MUP v20150202](https://github.com/oravec-juraj/mup/wiki/MUP_v20150202)
 
 ### improvements/changes:
 * extended list of available "Robust MPC Approach":
@@ -130,7 +130,7 @@ Fixed in: MUP r20160529.
 * RMPC mehotd Huang et al. (2011) has a bug in SDP constraints, there was missing the constraint related to upper bounds of Lyapunov functions. Fixed in: MUP r20150616.
 * RMPC method Zhang et al. (2013) has a bug in SDP constraints, there was incorrect index in SDLF assign. Fixed in: MUP r20150616.
 
-# [ MUP v20141127](https://bitbucket.org/oravec/mup/wiki/MUP_v20141127)
+# [ MUP v20141127](https://github.com/oravec-juraj/mup/wiki/MUP_v20141127)
 
 ### fixed bugs:
 * fixed bug in the command-line-designed robust MPC using *opt_cuzzola.m*.
@@ -138,7 +138,7 @@ Fixed in: MUP r20160529.
 ### known bugs and limitations:
 * figures plotted using *rmpc_plot.m* may not be displayed correctly in MATLAB R2014a and R2014b. Fixed in: MUP v20150202.
 
-# [ MUP v20141120](https://bitbucket.org/oravec/mup/wiki/MUP_v20141120)
+# [ MUP v20141120](https://github.com/oravec-juraj/mup/wiki/MUP_v20141120)
 
 ### fixed bugs:
 * inserted missing m-file *get_variat.m*.
@@ -146,7 +146,7 @@ Fixed in: MUP r20160529.
 ### known bugs and limitations:
 * when design the robust MPC directly in command line by *opt_cuzzola.m*, then the robust MPC was not designed taking into account the robust invariant ellipsoid. When design the robust MPC using the *rmpc_block* in MATLAB/Simulink (i.e., using *sdp_cuzzola.m*), then the obtained results were correct. Fixed in: MUP v20141127.
 
-# [ MUP v20140530 ](https://bitbucket.org/oravec/mup/wiki/MUP_v20140530)
+# [ MUP v20140530 ](https://github.com/oravec-juraj/mup/wiki/MUP_v20140530)
 
 ### improvements/changes:
 * extended list of available "Robust MPC Approach":
@@ -169,7 +169,7 @@ Fixed in: MUP r20160529.
 ### known bugs and limitations:
 * missing m-file *get_variat.m*. Fixed in: MUP v20141120.
 
-# [ MUP v20130717 ](https://bitbucket.org/oravec/mup/wiki/MUP_v20130717)
+# [ MUP v20130717 ](https://github.com/oravec-juraj/mup/wiki/MUP_v20130717)
 * initial version
 ### known bugs and limitations:
 * when "Feasibility check" = "enable" and "Robust MPC Approach" = "PDLF", then the feasibility check may return information about infeasible solution also in case the SDP was in fact feasible. Fixed in: MUP v20140530.
