@@ -1,7 +1,7 @@
 # MUP
-*r20161207* [ [changelog] ](https://bitbucket.org/oravec/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://bitbucket.org/oravec/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://bitbucket.org/oravec/mup/wiki/cli) [ [SOFT-CON] ](https://bitbucket.org/oravec/mup/wiki/SOFT-CON)
+*r20161207* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
-*wiki20200228.1*
+*wiki20200325.1*
 
 ## MUP Description
 
@@ -31,7 +31,7 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 
 >address = {Portland, Oregon, USA},
 
->url = {https://bitbucket.org/oravec/mup/wiki/}
+>url = {https://github.com/oravec-juraj/mup/wiki/}
 
 >}
 
@@ -53,7 +53,7 @@ The toolbox has been created in MATLAB/Simulink programming environment. It can 
 
 To install the toolbox in successful way, go through the following seven steps:
 
-1. Download the software package from the link: [download](https://bitbucket.org/oravec/mup/downloads).
+1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/downloads).
 2. Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/mup).
 3. Run MATLAB.
 4. In the MATLAB menu use File/Set Path...
@@ -166,13 +166,13 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 
 >address = {Bratislava, Slovak Republic},
 
->url = {https://bitbucket.org/oravec/mup/wiki/}
+>url = {https://github.com/oravec-juraj/mup/wiki/}
 
 >}
 
 
 ## RMPC_BLOCK
-[ [RMPC_BLOCK] ](https://bitbucket.org/oravec/mup/wiki/rmpc_block)
+[ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block)
 
 We developed MATLAB/Simulink block RMPC_BLOCK that enables to design RMPC in efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
 ```
@@ -190,21 +190,21 @@ To demonstrate robust MPC design using our MATLAB/Simulink block type in MATLAB 
 ```
 mup_rmpcblock_demo
 ```
-The more information can be found in wiki page [RMPC_BLOCK](https://bitbucket.org/oravec/mup/wiki/rmpc_block).
+The more information can be found in wiki page [RMPC_BLOCK](https://github.com/oravec-juraj/mup/wiki/rmpc_block).
 
 ## RMPC Design using MATLAB CLI##
-[ [MUP and CLI] ](https://bitbucket.org/oravec/mup/wiki/cli)
+[ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli)
 
 MUP enables to design RMPC also using MATLAB Command Line Interface (CLI). It enables to implement the RMPC design into the more complex control problems.
 To demonstrate robust MPC design using MATLAB CLI type in MATLAB COMMAND-WINDOW:
 ```
 mup_rmpc_demo
 ```
-The more information can be found in wiki page [MUP and CLI](https://bitbucket.org/oravec/mup/wiki/cli).
+The more information can be found in wiki page [MUP and CLI](https://github.com/oravec-juraj/mup/wiki/cli).
 
 ## SOFT-CON
 
-MUP toolbox has the module to implement LMI-based soft constraints on control inputs and system outputs. More information can be found using [SOFT-CON module homapge](https://bitbucket.org/oravec/mup/wiki/SOFT-CON).
+MUP toolbox has the module to implement LMI-based soft constraints on control inputs and system outputs. More information can be found using [SOFT-CON module homapge](https://github.com/oravec-juraj/mup/wiki/SOFT-CON).
 
 ## Benchmarks
 
