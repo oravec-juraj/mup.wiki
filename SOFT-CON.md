@@ -2,7 +2,7 @@
 
 *since MUP_R20160321*
 
-*wiki20200228*
+*wiki20200325*
 
 We have developed a novel SOFT-CON module to implement the input and output soft constraints into the LMI-based robust MPC design. As a result, we can design robust MPC subject to the soft constraints in effective and uer friendly way. 
 
@@ -45,17 +45,17 @@ The detail information about the considered form of soft constraint implementati
 
 >@inproceedings{mup_soft_con,
 
->author	 = 	{J. Oravec and M. Bako\v{s}ov\'a},
+>author  =  {J. Oravec and M. Bako\v{s}ov\'a},
 
->title	 = 	{Soft Constraints in the Robust MPC Design via {LMI}s},
+>title   =  {Soft Constraints in the Robust MPC Design via {LMI}s},
 
->booktitle	 = 	{IEEE American Control Conference},
+>booktitle   =  {IEEE American Control Conference},
 
 > pages = {3588-3593},
 
->year	 = 	{2016},
+>year    =  {2016},
 
->address	 = 	{Boston, MA, USA}
+>address     =  {Boston, MA, USA}
 
 >}
 
