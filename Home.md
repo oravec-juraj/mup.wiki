@@ -5,7 +5,7 @@
 
 ## MUP Description
 
-MUP is MATLAB/Simulink toolbox for on-line robust MPC design in LMI-framework. MUP toolbox represents the effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependences are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is MATLAB/Simulink toolbox for on-line robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependences are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
@@ -41,7 +41,7 @@ MUP toolbox is distributed under the GNU [General Public License (GPL)](http://w
 
 ## MUP Localization
 
-The software is recently localized into following languages:
+The software is recently localized into the following languages:
 
 * English
 
@@ -51,7 +51,7 @@ The toolbox has been created in MATLAB/Simulink programming environment. It can 
 
 ## MUP Installation
 
-To install the toolbox in successful way, go through the following seven steps:
+To install the toolbox in a successful way, go through the following seven steps:
 
 1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/downloads).
 2. Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/mup).
@@ -74,7 +74,7 @@ To check the functionality of MUP toolbox type:
 ```
 muptest;
 ```
-Then the output may looks like follow:
+Then the output may look like follow:
 ```
  MUPTEST finished.
  RMPC methods available.
@@ -133,7 +133,7 @@ MATLAB/Simulink RMPC_BLOCK enables to compute on-line robust MPC control input f
 * [M. V. Kothare, V. Balakrishnan, M. Morari (1996): Robust Constrained Model Predictive Control Using Linear Matrix Inequalities. Automatica 32, 10, 1361-1379.](http://www.sciencedirect.com/science/article/pii/0005109896000635)
 * [F. A. Cuzzola, J. C. Geromel, M. Morari (2002): An Improved Approach for Constrained Robust Model Predictive Control, Automatica 38, 7, 1183-1189.](http://www.sciencedirect.com/science/article/pii/S0005109802000122)
 * [W. J. Mao (2003): Robust Stabilization of Uncertain Time-Varying Discrete Systems and Comments on "An Improved Approach for Constrained Robust Model Predictive Control". Automatica 39, 1109-1112.](http://www.sciencedirect.com/science/article/pii/S0005109803000694)
-* [Z. Wan, M. V. Kothare (2003): Efficient Robust Constrained Model Predictive Control with a Time Varying Terminal Constraint Set. System & Control Letters 48, 375-383.](http://www.sciencedirect.com/science/article/pii/S0167691102002918)
+* [Z. Wan, M. V. Kothare (2003): Efficient Robust Constrained Model Predictive Control with a Time-Varying Terminal Constraint Set. System & Control Letters 48, 375-383.](http://www.sciencedirect.com/science/article/pii/S0167691102002918)
 * [Y. Y. Cao, Z. Lin (2005): Min-max MPC Algorithm for LPV Systems Subject to Input Saturation. Control Theory and Applications, IEE Proceedings 153, 266-272.](http://www.scopus.com/record/display.url?eid=2-s2.0-18844365393&origin=resultslist&sort=plf-f&src=s&st1=10.1049%2fip-cta%3a20041314&sid=138488EF1D94436E57537248C13F548B.aqHV0EoE4xlIF3hgVWgA%3a400&sot=b&sdt=b&sl=28&s=DOI%2810.1049%2fip-cta%3a20041314%29&relpos=0&relpos=0&citeCnt=15&searchTerm=DOI%2810.1049%2Fip-cta%3A20041314%29)
 * [B. C. Ding, Y. G. Xi, M. T. Cychowski, T. O'Mahoney (2007): Improving Off-line Approach to Robust MPC Based-on Nominal Performance Cost, Automatica, 43, 158-163.](http://www.sciencedirect.com/science/article/pii/S0005109806003219)
 * [Z. Li, Y. Shi, D. Sun, L. Wang (2008): An Improved Constrained Robust Model Predictive Control Algorithm for Linear Systems with Polytopic Uncertainty. Proc. of the 2008 IEEE/ASME Int. Conf. on Advanced Intelligent Mechatronics, Xi'an, China, 1272-1277.](http://www.scopus.com/record/display.url?eid=2-s2.0-52449114467&origin=resultslist&sort=plf-f&src=s&st1=An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty&sid=138488EF1D94436E57537248C13F548B.aqHV0EoE4xlIF3hgVWgA%3a560&sot=b&sdt=b&sl=118&s=TITLE%28An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty%29&relpos=0&relpos=0&citeCnt=2&searchTerm=TITLE%28An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty%29)
