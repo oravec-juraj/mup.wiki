@@ -1,7 +1,7 @@
 # MUP and CLI
-r20160523 [ [Home] ](https://bitbucket.org/oravec/mup/wiki/Home) [ [changelog] ](https://bitbucket.org/oravec/mup/wiki/changelog)
+r20160523 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
 
-wiki20160215.1
+wiki20200325.1
 
 This page briefly explain how to use MUP in MATLAB Command Line Interface (CLI).
 
