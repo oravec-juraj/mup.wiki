@@ -4,7 +4,7 @@
 
 *wiki20200325*
 
-We have developed a novel SOFT-CON module to implement the input and output soft constraints into the LMI-based robust MPC design. As a result, we can design robust MPC subject to the soft constraints in effective and uer friendly way. 
+We have developed a novel SOFT-CON module to implement the input and output soft constraints into the LMI-based robust MPC design. As a result, we can design robust MPC subject to the soft constraints in an effective and user-friendly way. 
 
 ## Setup
 
@@ -28,7 +28,7 @@ where:
 * Input soft-constraints indication: Esu: [Nsu x Nu -dimensional matrix is required] - the one-element of this matrix indicates the soft-constrained system inputs.
 * Output soft-constraints indication: Esy: [Nsy x Ny -dimensional matrix is required] - the one-element of this matrix indicates the soft-constrained system oututs.
 
-*Note: RMPC_BLOCK Mask SOFT-CON enables to interpret the matrices in advanced way, i.e., it is sufficient to set the control inputs and/or system outputs that are not soft-constrained using the value inifinity (Inf) and these particular parameters will be skipped for soft-consraints implementation.*
+*Note: RMPC_BLOCK Mask SOFT-CON enables to interpret the matrices in an advanced way, i.e., it is sufficient to set the control inputs and/or system outputs that are not soft-constrained using the value infinity (Inf) and these particular parameters will be skipped for soft-constraints implementation.*
 
 ## Supported robust MPC design methods
 
@@ -41,7 +41,7 @@ Here are listed currently supported robust MPC design methods (*this list is goi
 
 ## Reference
 
-The detail information about the considered form of soft constraint implementation from theoretical point of view can be found in the following paper. If you use the MUP's module SOFT-CON, then cite the paper, please.
+The detail information about the considered form of soft constraint implementation from the theoretical point of view can be found in the following paper. If you use the MUP's module SOFT-CON, then cite the paper, please.
 
 >@inproceedings{mup_soft_con,
 
@@ -71,5 +71,5 @@ or you can type:
 ```
 mup_rmpcblock_soft_con_demo
 ```
-to run demo of robust MPC design subject to soft constraints using the MATLAB/Simulink block RMPC_BLOCK.
+to run a demo of robust MPC design subject to soft constraints using the MATLAB/Simulink block RMPC_BLOCK.
 
