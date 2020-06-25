@@ -53,7 +53,7 @@ The toolbox has been created in MATLAB/Simulink programming environment. It can 
 
 To install the toolbox in a successful way, go through the following seven steps:
 
-1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/downloads).
+1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/releases).
 2. Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/mup).
 3. Run MATLAB.
 4. In the MATLAB menu use File/Set Path...
