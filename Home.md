@@ -1,11 +1,11 @@
 # MUP
-*r20161207* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
+*r20210621* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
-*wiki20200325.1*
+*wiki20210621.1*
 
 ## MUP Description
 
-MUP is MATLAB/Simulink toolbox for on-line robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependences are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
@@ -54,12 +54,12 @@ The toolbox has been created in MATLAB/Simulink programming environment. It can 
 To install the toolbox in a successful way, go through the following seven steps:
 
 1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/releases).
-2. Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/mup).
+2. Unzip the package into the required home folder (e.g.: MATLAB/toolbox/mup).
 3. Run MATLAB.
 4. In the MATLAB menu use File/Set Path...
 5. Use button [Add with Subfolders...].
-6. Find out the chosen home-folder.
-7. Use button [Save] to save the changes.
+6. Find out the chosen home folder.
+7. Use the button [Save] to save the changes.
 
 Alternatively, you can use [tbxmanager](http://www.tbxmanager.com/) to install MUP by typing:
 ```
@@ -70,11 +70,11 @@ and to update mup you can type:
 tbxmanager update mup
 ```
 
-To check the functionality of MUP toolbox type:
+To check the functionality of the MUP toolbox type:
 ```
 muptest;
 ```
-Then the output may look like follow:
+Then the output may look like the following:
 ```
  MUPTEST finished.
  RMPC methods available.
@@ -85,7 +85,7 @@ Then the output may look like follow:
 
 ## Problem to solve:
 
-The task is to find optimal robustly stabilizing state-feedback control law. The control inputs are computed using the gain matrix of state-feedback control law. This matrix is designed solving the semidefinite programming (SDP) of convex optimization problem. The problem is formulated using the linear matrix inequalities (LMI). The infinity prediction horizon is considered. The controlled process is described using the linear state-space system with parametric uncertainties in the discrete-time domain given by:
+The task is to find optimal robustly stabilizing state-feedback control law. The control inputs are computed using the gain matrix of the state-feedback control law. This matrix is designed to solve the semidefinite programming (SDP) of the convex optimization problem. The problem is formulated using the linear matrix inequalities (LMI). The infinity prediction horizon is considered. The controlled process is described using the linear state-space system with parametric uncertainties in the discrete-time domain given by:
 
 x(t+Ts) = A x(t) + B u(t), x(0) = x0,
 y(t) = C x(t),
@@ -103,7 +103,7 @@ where
 * C(v) is (Ny)-times-(Nu)-dimensional matrix of system outputs,
 * v    denotes the vertex-dependence of the uncertain system,
 * Ts   is the sampling time,
-* S is family of uncertain system determined by convex hull of vertex systems.
+* S is a family of the uncertain system determined by the convex hull of vertex systems.
  
 Then the state-feedback control law is designed as follows:
 
@@ -128,7 +128,7 @@ Presentation about MUP Toolbox can be downloaded here [ [How2use_mup.pdf] ](http
 
 ## Implemented RMPC methods
 
-MATLAB/Simulink RMPC_BLOCK enables to compute on-line robust MPC control input for a given system state. The controller is designed based on the following robust MPC design approaches:
+MATLAB/Simulink RMPC_BLOCK enables to compute of online robust MPC control input for a given system state. The controller is designed based on the following robust MPC design approaches:
 
 * [M. V. Kothare, V. Balakrishnan, M. Morari (1996): Robust Constrained Model Predictive Control Using Linear Matrix Inequalities. Automatica 32, 10, 1361-1379.](http://www.sciencedirect.com/science/article/pii/0005109896000635)
 * [F. A. Cuzzola, J. C. Geromel, M. Morari (2002): An Improved Approach for Constrained Robust Model Predictive Control, Automatica 38, 7, 1183-1189.](http://www.sciencedirect.com/science/article/pii/S0005109802000122)
@@ -138,7 +138,7 @@ MATLAB/Simulink RMPC_BLOCK enables to compute on-line robust MPC control input f
 * [B. C. Ding, Y. G. Xi, M. T. Cychowski, T. O'Mahoney (2007): Improving Off-line Approach to Robust MPC Based-on Nominal Performance Cost, Automatica, 43, 158-163.](http://www.sciencedirect.com/science/article/pii/S0005109806003219)
 * [Z. Li, Y. Shi, D. Sun, L. Wang (2008): An Improved Constrained Robust Model Predictive Control Algorithm for Linear Systems with Polytopic Uncertainty. Proc. of the 2008 IEEE/ASME Int. Conf. on Advanced Intelligent Mechatronics, Xi'an, China, 1272-1277.](http://www.scopus.com/record/display.url?eid=2-s2.0-52449114467&origin=resultslist&sort=plf-f&src=s&st1=An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty&sid=138488EF1D94436E57537248C13F548B.aqHV0EoE4xlIF3hgVWgA%3a560&sot=b&sdt=b&sl=118&s=TITLE%28An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty%29&relpos=0&relpos=0&citeCnt=2&searchTerm=TITLE%28An+Improved+Constrained+Robust+Model+Predictive+Control+Algorithm+for+Linear+Systems+with+Polytopic+Uncertainty%29)
 * [H. Huang, D. Li, Z. Lin, Y. Xi (2011): An Improved Robust Model Predictive Control Design in the Presence of Actuator Saturation. Automatica 47, 861-864.](http://www.sciencedirect.com/science/article/pii/S0005109811000604)
-* [L. Zhang, J. Wang, K. Li (2013): Min-Max MPC for LPV Systems Subject to Actuator Saturation by a Saturation-dependent Lyapunov Function. Proc. of the 32th Chinese Control Cnference, Xi'an, China, 4087-4092.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6640136)
+* [L. Zhang, J. Wang, K. Li (2013): Min-Max MPC for LPV Systems Subject to Actuator Saturation by a Saturation-dependent Lyapunov Function. Proc. of the 32nd Chinese Control Conference, Xi'an, China, 4087-4092.](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6640136)
 
 There are five more alternative robust MPC design approaches:
 
@@ -174,7 +174,7 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 ## RMPC_BLOCK
 [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block)
 
-We developed MATLAB/Simulink block RMPC_BLOCK that enables to design RMPC in efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
+We developed MATLAB/Simulink block RMPC_BLOCK that enables to the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
 ```
 mup_rmpcblock_init
 ```
@@ -190,17 +190,17 @@ To demonstrate robust MPC design using our MATLAB/Simulink block type in MATLAB 
 ```
 mup_rmpcblock_demo
 ```
-The more information can be found in wiki page [RMPC_BLOCK](https://github.com/oravec-juraj/mup/wiki/rmpc_block).
+More information can be found on the wiki page [RMPC_BLOCK](https://github.com/oravec-juraj/mup/wiki/rmpc_block).
 
 ## RMPC Design using MATLAB CLI##
 [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli)
 
-MUP enables to design RMPC also using MATLAB Command Line Interface (CLI). It enables to implement the RMPC design into the more complex control problems.
+MUP enables to the design of RMPC also using MATLAB Command Line Interface (CLI). It enables to implementation of the RMPC design into the more complex control problems.
 To demonstrate robust MPC design using MATLAB CLI type in MATLAB COMMAND-WINDOW:
 ```
 mup_rmpc_demo
 ```
-The more information can be found in wiki page [MUP and CLI](https://github.com/oravec-juraj/mup/wiki/cli).
+More information can be found on the wiki page [MUP and CLI](https://github.com/oravec-juraj/mup/wiki/cli).
 
 ## SOFT-CON
 
@@ -213,7 +213,7 @@ It is possible to implement the RMPC considering some benchmark uncertain system
 * benchmark of the paper [Kothare et al. (1996)](http://www.sciencedirect.com/science/article/pii/0005109896000635): *benchmark_kothare*,
 * benchmark of the paper [Cuzzola et al. (2002)](http://www.sciencedirect.com/science/article/pii/S0005109802000122): *benchmark_cuzzola*.
 
-To load, e.g., benchmark of *Kothare et al. (1996)* type:
+To load, e.g., a benchmark of *Kothare et al. (1996)* type:
 ```
 benchmark_kothare % to load the benchmark system
 mup_expand_rmpc_block_ws % to expand its variables
