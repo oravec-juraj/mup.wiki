@@ -3,16 +3,24 @@
 ## changelog revision:
 *wiki20200325.1*
 
-We recommend you to use the up-to-date version of MUP toolbox.
+We recommend you to use the up-to-date version of the MUP toolbox.
 Therefore, install the current version from [download-page](https://github.com/oravec-juraj/mup/downloads), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
 ```
 tbxmanager update mup
 ```
 
-# [ MUP r20161207](https://github.com/oravec-juraj/mup/wiki/Home)
+# [ MUP r20210621](https://github.com/oravec-juraj/mup/wiki/Home)
+
+### improvements/changes:
+* complex compatibility update 
+
+### known bugs and limitations:
+*none*
+
+# [ MUP r20161207](https://github.com/oravec-juraj/mup/wiki/MUP_R20210621)
 
 ### fixed bugs:
-* fixed bug in robust MPC design using RMPC_BLOCK, when no soft-constraints are considered.
+* fixed bug in robust MPC design using RMPC_BLOCK, when no soft constraints are considered.
 * fixed bug in robust MPC design SOFT-CON DEMO using RMPC_BLOCK.
 
 ### known bugs and limitations:
@@ -70,7 +78,7 @@ Fixed in: MUP r20160529.
 >* adopted MATLAB/Simulink RMPC_BLOCK,
 >* adopted demos,
 * implemented simple self-test run by *muptest*.
-* updated mask of MATLAB/Simulink RMPC_BLOCK to open the MUP's homepage, when push the button HELP. If the page is not available, then the README-file is opened.
+* updated mask of MATLAB/Simulink RMPC_BLOCK to open the MUP's homepage, when push the button HELP. If the page is not available, then the README file is opened.
 * changed names of robust MPC methods:
 >* "Mao et Cao (2015)" renamed to "PDLF and ACIS".
 >* "Mao et Huang (2015)" renamed to "PDLF and WACIS".
@@ -83,9 +91,9 @@ Fixed in: MUP r20160529.
 
 ### known bugs and limitations:
 * when the control law is designed using RMPC methods *Cuzzola et al. (2002)* or *Ding et al. (2007)* then MUP toolbox may crash. Fixed in MUP r20160211.
-* when running *mup_rmpc_demo* then MUP toolbox may crash when storing the data. Fixed in MUP r20160211.
-* when running *mup_rmpc_demo* considering the unconstrained control input, then MUP toolbox may crash during control input saturation. Fixed in MUP r20160211.
-* when plot RMPC trajectories using *rmpc_plot* then MUP toolbox may crash. Fixed in MUP r20160211.
+* when running *mup_rmpc_demo* then the MUP toolbox may crash when storing the data. Fixed in MUP r20160211.
+* when running *mup_rmpc_demo* considering the unconstrained control input, then the MUP toolbox may crash during control input saturation. Fixed in MUP r20160211.
+* when plot RMPC trajectories using *rmpc_plot* then the MUP toolbox may crash. Fixed in MUP r20160211.
 
 # [ MUP r20150617](https://github.com/oravec-juraj/mup/wiki/MUP_r20150617)
 
@@ -114,11 +122,11 @@ Fixed in: MUP r20160529.
 * extended list of supported solvers:
 >* added "MOSEK".
 * extended features of CLI:
->* enabled inline fesibility chcek,
+>* enabled inline feasibility check,
 >* removed *opt_$rmpc_name* for CLI RMPC design. Robust MPC is designed by *sdp_$rmpc_name* in both, in CLI and in Simulink by *rmpc_block*.
 * extended *mup_rmpc_demo*
 * ensured backward compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* with MATLAB R2012a and R2011b using *mup_rmpcblock_demo_model_r2012a* and *mup_rmpcblock_demo_model_r2011b*.
-* ensured backward compatibility of plotted figures using *rmpc_plot_r13b* with MATLAB R2013b and sooner.
+* ensured backwards compatibility of plotted figures using *rmpc_plot_r13b* with MATLAB R2013b and sooner.
 * MUP toolbox is available for users of [tbxmanager](http://www.tbxmanager.com/).
 
 ### fixed bugs:
@@ -144,7 +152,7 @@ Fixed in: MUP r20160529.
 * inserted missing m-file *get_variat.m*.
 
 ### known bugs and limitations:
-* when design the robust MPC directly in the command line by *opt_cuzzola.m*, then the robust MPC was not designed taking into account the robust invariant ellipsoid. When design the robust MPC using the *rmpc_block* in MATLAB/Simulink (i.e., using *sdp_cuzzola.m*), then the obtained results were correct. Fixed in: MUP v20141127.
+* when designing the robust MPC directly in the command line by *opt_cuzzola.m*, then the robust MPC was not designed taking into account the robust invariant ellipsoid. When design the robust MPC using the *rmpc_block* in MATLAB/Simulink (i.e., using *sdp_cuzzola.m*), then the obtained results were correct. Fixed in: MUP v20141127.
 
 # [ MUP v20140530 ](https://github.com/oravec-juraj/mup/wiki/MUP_v20140530)
 
