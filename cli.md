@@ -1,7 +1,7 @@
 # MUP and CLI
-r20160523 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
+r20210708 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
 
-wiki20200325.1
+wiki20210708.1
 
 This page briefly explains how to use MUP in MATLAB Command Line Interface (CLI).
 
@@ -117,36 +117,44 @@ that returns MATLAB cell-arrays:
 
 ```
 rmpc_list = 
-
     'Cao et al. (2005)'
+    'Cao et al. (2005) - Soft-Con'
     'Cuzzola et al. (2002)'
     'Ding et al. (2007)'
     'Huang et al. (2011)'
     'Kothare et al. (1996)'
+    'Kothare et al. (1996) - Soft-Con'
     'Li et al. (2008)'
     'Mao (2003)'
-    'Mao et Cao (2015)'
-    'Mao et Huang (2015)'
+    'PDLF and ACIS'
+    'PDLF and WACIS'
+    'Shi et al. (2013)'
     'Wan et al. (2003)'
-    'Wan et Cao (2015)'
-    'Wan et Huang (2015)'
-    'Wan et Zhang (2015)'
+    'NSO and ACIS'
+    'NSO and ACIS - Soft-Con'
+    'NSO and WACIS'
+    'Wan et al. (2003) - Soft-Con'
+    'NSO and SDLF'
     'Zhang et al. (2013)'
 
 rmpc_kwds = 
-
     'cao'
+    'cao_soft_con'
     'cuzzola'
     'ding'
     'huang'
     'kothare'
+    'kothare_soft_con'
     'li'
     'mao'
     'mao_cao'
     'mao_huang'
+    'shi'
     'wan'
     'wan_cao'
+    'wan_cao_soft_con'
     'wan_huang'
+    'wan_soft_con'
     'wan_zhang'
     'zhang'
 ```
