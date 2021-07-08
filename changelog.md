@@ -12,7 +12,7 @@ tbxmanager update mup
 # [ MUP R20210708](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ### improvements/changes:
-* complex compatibility update 
+* complex compatibility update including: 
 >* homepage (including wiki) of MUP was moved from BITBUCKET to GITHUB
 >* help/support of mup_rmpc_block was redirected from BITBUCKET to GITHUB
 >* backward compatibility of mup_rmpcblock_init and mup_rmpcblock_demo is ensured subject to MATLAB R2014a and newer
