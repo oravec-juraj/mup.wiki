@@ -1,15 +1,15 @@
 [ [HomeWiki] ](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ## changelog revision:
-*wiki20200325.1*
+*wiki20210708.1*
 
-We recommend you to use the up-to-date version of the MUP toolbox.
+We recommend you using the up-to-date version of the MUP toolbox.
 Therefore, install the current version from [download-page](https://github.com/oravec-juraj/mup/downloads), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
 ```
 tbxmanager update mup
 ```
 
-# [ MUP r20210621](https://github.com/oravec-juraj/mup/wiki/Home)
+# [ MUP R20210708](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ### improvements/changes:
 * complex compatibility update 
