@@ -1,5 +1,5 @@
 # MUP
-*r20210621* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
+*r20210708* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
 *wiki20210621.1*
 
@@ -77,9 +77,14 @@ muptest;
 Then the output may look like the following:
 ```
  MUPTEST finished.
- RMPC methods available.
+ RMPC design methods are available.
+ List of available methods:
+   1: Cao et al. (2005)
+  ...
+  19: Zhang et al. (2013)
  YALMIP found.
- SDP solver(s): CSDP,DSDP,MOSEK,PENLAB,SDPA,SDPLR,SDPT3,SeDuMi.
+ SDP solver(s): MOSEK,SCS,SeDuMi.
+ SOFT-CON module is available.
  No problems detected.
 ```
 
@@ -174,7 +179,7 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 ## RMPC_BLOCK
 [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block)
 
-We developed MATLAB/Simulink block RMPC_BLOCK that enables to the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
+We developed MATLAB/Simulink block RMPC_BLOCK that enables the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
 ```
 mup_rmpcblock_init
 ```
@@ -195,7 +200,7 @@ More information can be found on the wiki page [RMPC_BLOCK](https://github.com/o
 ## RMPC Design using MATLAB CLI##
 [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli)
 
-MUP enables to the design of RMPC also using MATLAB Command Line Interface (CLI). It enables to implementation of the RMPC design into the more complex control problems.
+MUP enables the design of RMPC also using MATLAB Command Line Interface (CLI). It enables to implementation of the RMPC design into the more complex control problems.
 To demonstrate robust MPC design using MATLAB CLI type in MATLAB COMMAND-WINDOW:
 ```
 mup_rmpc_demo
