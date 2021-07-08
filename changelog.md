@@ -4,7 +4,7 @@
 *wiki20210708.1*
 
 We recommend you using the up-to-date version of the MUP toolbox.
-Therefore, install the current version from [download-page](https://github.com/oravec-juraj/mup/downloads), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
+Therefore, install the current version from [download-page](https://github.com/oravec-juraj/mup/releases), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
 ```
 tbxmanager update mup
 ```
