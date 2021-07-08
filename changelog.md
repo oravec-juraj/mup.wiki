@@ -15,7 +15,7 @@ tbxmanager update mup
 * complex compatibility update including: 
 >* homepage (including wiki) of MUP was moved from BITBUCKET to GITHUB
 >* help/support of mup_rmpc_block was redirected from BITBUCKET to GITHUB
->* backward compatibility of mup_rmpcblock_init and mup_rmpcblock_demo is ensured subject to MATLAB R2014a and newer
+>* backward compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* is ensured subject to MATLAB R2014a and newer
 * extended list of available "Robust MPC Approach":
 >* added "Shi et al. (2013)"
 * extended list of supported solvers:
