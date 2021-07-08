@@ -101,7 +101,7 @@ chk_feas = 'on'; % Enable Feasibility Chcek
 % chk_feas = 'off'; % DIsable Feasibility Chcek
 ```
 
-Next we need to select the required RMPC design method. We use the function for user-friendly selection in MATLAB CLI:
+Next, we need to select the required RMPC design method. We use the function for user-friendly selection in MATLAB CLI:
 
 ```
 %% Select RMPC method Using CLI
@@ -159,7 +159,7 @@ rmpc_kwds =
     'zhang'
 ```
 
-Then we choose the required method. For example Kothre et al. (1996) is placed on the 5th position:
+Then we choose the required method. For example, Kothre et al. (1996) is placed in the 5th position:
 
 ```
 position = 5;
@@ -210,7 +210,7 @@ nk = 10;
 for vtx = 1 : nv
 ```
 
-Next we initialize the matrix of the system-state vector evaluation in time using the system initial conditions:
+Next, we initialize the matrix of the system-state vector evaluation in time using the system initial conditions:
 
 ```
 %% Initialization
@@ -270,7 +270,7 @@ Then we implement the computed control action into the uncertain linear discrete
 x(:,k+1) = A{vtx}*x(:,k) + B{vtx}*u_sat(:,k);
 ```
 
-We compute the current value of quadratic quality criterion:
+We compute the current value of the quadratic quality criterion:
 
 ```
 %% Quadratic Quality Criterion
