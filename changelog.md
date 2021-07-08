@@ -23,9 +23,9 @@ tbxmanager update mup
 * updated MUPTEST to show list of available Robust MPC design methods
 
 ### fixed bugs:
-* fixed bug in *sdp_zhang* (Zhang et al., 2013) and *wan_zhang* (NSO and SDLF), former release was overwriting constraint on semidefiniteness of SDLF matrix (W>=0), but the feasibility check was correct
-* fixed bug in *feas_huang* (Huang et al., 2011) and *feas_mao_huang* (PDLF and WACIS), former release did not indicate the corresponding input index in feasibility check, but this bug in verbose mode had no impact on the validity of the feasibility check
-* fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: *NSO and WACIS*, *PDLF and WACIS*, because parameter *BETA* was assigned to their previous names (*WAN and HUANG*, *MAO and HUANG*)
+* fixed bug in *sdp_zhang* ("Zhang et al., 2013") and *wan_zhang* ("NSO and SDLF"), former release was overwriting constraint on semidefiniteness of SDLF matrix (W>=0), but the feasibility check was correct
+* fixed bug in *feas_huang* ("Huang et al., 2011") and *feas_mao_huang* ("PDLF and WACIS"), former release did not indicate the corresponding input index in feasibility check, but this bug in verbose mode had no impact on the validity of the feasibility check
+* fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because parameter *BETA* was assigned to their previous names ("WAN and HUANG", "MAO and HUANG")
 
 ### known bugs and limitations:
 *none*
@@ -37,9 +37,9 @@ tbxmanager update mup
 * fixed bug in robust MPC design SOFT-CON DEMO using RMPC_BLOCK.
 
 ### known bugs and limitations:
-* RMPC methods *Zhang et al. (2013)* and *NSO and SDLF* have a bug in SDP constraints, there is overwriten constraint on semidefiniteness of SDLF matrix (W>=0), but the feasibility check is correct
-* feasibility check of RMPC methods *Huang et al. (2011)*, *PDLF and WACIS* does not indicate the corresponding input index in feasibility check, but this bug in verbose mode has no impact on the validity of the feasibility check
-* in *mup_rmpc_demo*, the parameter BETA is not assicned correctly to WACIS-related alternative RMPC design methods: *NSO and WACIS*, *PDLF and WACIS*, because (WAN and HUANG, MAO and HUANG) fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: NSO and WACIS, PDLF and WACIS, because 
+* RMPC methods "Zhang et al. (2013)" and "NSO and SDLF" have a bug in SDP constraints, there is overwriten constraint on semidefiniteness of SDLF matrix (W>=0), but the feasibility check is correct
+* feasibility check of RMPC methods "Huang et al. (2011)", "PDLF and WACIS" does not indicate the corresponding input index in feasibility check, but this bug in verbose mode has no impact on the validity of the feasibility check
+* in *mup_rmpc_demo*, the parameter BETA is not assicned correctly to WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because ("WAN and HUANG", "MAO and HUANG") fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because 
 
 # [ MUP r20160529](https://github.com/oravec-juraj/mup/wiki/MUP_r20160529)
 
