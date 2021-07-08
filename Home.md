@@ -180,17 +180,17 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 ## RMPC_BLOCK
 [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block)
 
-We developed MATLAB/Simulink block RMPC_BLOCK that enables the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB 2014a (or later): 
+We developed MATLAB/Simulink block RMPC_BLOCK that enables the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB R2021a (or later): 
 ```
 mup_rmpcblock_init
 ```
-To run RMPC_BLOCK in MATLAB 2012a, 2012b, 2013a, or 2013b type (*.slx*): 
+To run RMPC_BLOCK in MATLAB R2019b, R2020a, R2020b: 
 ```
-mup_rmpcblock_init_r2012a
+mup_rmpcblock_init_r2019b
 ```
-To run RMPC_BLOCK in MATLAB 2011b (*.mdl*): 
+To run RMPC_BLOCK in MATLAB 2019a and older (up to MATLAB R2014a):
 ```
-mup_rmpcblock_init_r2011b
+mup_rmpcblock_init_r2014a
 ```
 To demonstrate robust MPC design using our MATLAB/Simulink block type in MATLAB COMMAND-WINDOW:
 ```
@@ -198,7 +198,7 @@ mup_rmpcblock_demo
 ```
 More information can be found on the wiki page [RMPC_BLOCK](https://github.com/oravec-juraj/mup/wiki/rmpc_block).
 
-## RMPC Design using MATLAB CLI##
+## RMPC Design using MATLAB CLI
 [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli)
 
 MUP enables the design of RMPC also using MATLAB Command Line Interface (CLI). It enables to implementation of the RMPC design into the more complex control problems.
