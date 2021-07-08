@@ -314,7 +314,7 @@ Finally, we can plot the obtained simulation results:
 temp = rmpc_plot(data);
 ```
 
-The whole DEMO can be found next, or can be simply downloaded [[download](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/mup_rmpc_demo.m)]:
+The whole DEMO can be found next:
 
 ```
 %% Step 1: Define Uncertain System
