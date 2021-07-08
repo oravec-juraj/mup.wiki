@@ -1,5 +1,5 @@
 # MUP and CLI
-r20210708 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
+R20210708 [ [Home] ](https://github.com/oravec-juraj/mup/wiki/Home) [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog)
 
 wiki20210708.1
 
