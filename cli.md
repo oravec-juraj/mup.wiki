@@ -7,7 +7,7 @@ This page briefly explains how to use MUP in MATLAB Command Line Interface (CLI)
 
 Presentation about MUP Toolbox and CLI can be downloaded here [ [How2use_mup.pdf] ](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
 
-We will consider the case study of robust MPC design based on the RMPC_OPTIMIZER (designed by YALMIP/OPTIMIZER) with enabled feasibility check.
+We will consider the case study of robust MPC design based on the RMPC_OPTIMIZER (designed by YALMIP/OPTIMIZER) with an enabled feasibility check.
 
 In general, the robust MPC design problem can be expanded into the following steps:
 
@@ -317,7 +317,7 @@ temp = rmpc_plot(data);
 The whole DEMO can be found next, or can be simply downloaded [[download](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/mup_rmpc_demo.m)]:
 
 ```
-%% Step 1: Define the Uncertain System
+%% Step 1: Define Uncertain System
 
 % 1st Vertex
 A{1,1} = [0.93, 0.51; 0.38, 0.83];
@@ -347,10 +347,6 @@ x_max = [10;10];
 Wx = eye(2);
 Wu = eye(1);
 
-%% Alternatively, except for Steps 1,2, you can load the benchmark system here
-% benchmark_cuzzola % Load benchmark system
-% mup_expand_rmpc_block_ws % Expand its variables
-
 %% on/off Feasibility Chcek
 chk_feas = 'on'; % Enable Feasibility Chcek
 % chk_feas = 'off'; % Disable Feasibility Chcek
@@ -359,8 +355,11 @@ chk_feas = 'on'; % Enable Feasibility Chcek
 [rmpc_method,rmpc_kwd] = mup_cli_rmpc_method;
 
 %% Additional RMPC Tunning Parameter
-if( (isequal(rmpc_method,'Huang et al. (2011)')) | (isequal(rmpc_method,'Wan et Huang ((2015))')) | (isequal(rmpc_method,'Mao et Huang (2015)')) )
+if( (isequal(rmpc_method,'Huang et al. (2011)')) | (isequal(rmpc_method,'PDLF and ACIS')) | (isequal(rmpc_method,'PDLF and WACIS')) )
     beta=1e3;
+elseif ( (isequal(rmpc_method,'Shi et al. (2013)')) )
+    N = 3; % Predictin horizon
+    param = N;
 end % if
 
 
@@ -377,9 +376,9 @@ mup_rmpc_opt
 %% Step 5: Closed-loop Control Performance
 
 %% Number of Control Steps
-nk = 300;
+nk = 10;
 %
-for vtx = 1 : 1% nv
+for vtx = 1 : nv
 
 %% Initialization
 disp(sprintf('\n Vertex processing: %d of %d',vtx,nv))
@@ -433,5 +432,6 @@ save(filename,'data','-v6')
 
 %% Plot the Obtained Results
 temp = rmpc_plot(data);
+
 
 ```
