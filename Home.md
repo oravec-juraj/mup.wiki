@@ -47,7 +47,7 @@ The software is recently localized into the following languages:
 
 ## MUP Compatibility
 
-The toolbox has been created in MATLAB/Simulink programming environment. It can be run in MATLAB 2013a - Simulink v8.1 and newer.
+The toolbox has been created in MATLAB/Simulink programming environment. It can be run in MATLAB 2014a - Simulink v8.3 and newer.
 
 ## MUP Installation
 
