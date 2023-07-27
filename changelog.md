@@ -14,7 +14,7 @@ tbxmanager update mup
 * complex compatibility update including: 
 >* (backward) compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* is ensured subject to MATLAB R2023a
 ### fixed bugs:
-* fixed bug in *README* linking to the current homepage
+* fixed bug in *README*: updated URL linking to the current homepage
 
 # [ MUP R20210708](https://github.com/oravec-juraj/mup/wiki/Home)
 
