@@ -1,11 +1,11 @@
 # MUP R20230727
-*R20210708* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
+*R20230727* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
 *wiki20230727.1*
 
 ## MUP Description
 
-MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
