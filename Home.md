@@ -5,7 +5,7 @@
 
 ## MUP Description
 
-MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
