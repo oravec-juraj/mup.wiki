@@ -1,7 +1,7 @@
-# MUP R20210708
+# MUP R20230727
 *R20210708* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
-*wiki20210708.1*
+*wiki20230727.1*
 
 ## MUP Description
 
@@ -11,7 +11,7 @@ If you use the MUP toolbox, we would be happy to hear about it. Please let us kn
 
 ## MUP Citation
 
-MUP toolbox has been presented in American Control Conference, June 4-6 2014, in Portland, Oregon, USA:
+MUP toolbox has been presented at American Control Conference, June 4-6 2014, in Portland, Oregon, USA:
 
 [Bakošová, M. - Oravec, J.: Robust Model Predictive Control of a Laboratory Two-Tank System. In Proc. of the American Control Conference, Portland, Oregon, USA, pp. 5242-5247, 2014. ](http://www.scopus.com/record/display.url?eid=2-s2.0-84905674570&origin=resultslist&sort=plf-f&src=s&st1=Robust+model+predictive+control+of+a+laboratory+two-tank+system&sid=269F40DE7F67A99BC39839ABD67F27BE.53bsOu7mi7A1NSY7fPJf1g%3a290&sot=b&sdt=b&sl=78&s=TITLE-ABS-KEY%28Robust+model+predictive+control+of+a+laboratory+two-tank+system%29&relpos=0&relpos=0&citeCnt=1&searchTerm=TITLE-ABS-KEY%28Robust+model+predictive+control+of+a+laboratory+two-tank+system%29)
 
@@ -90,7 +90,7 @@ Then the output may look like the following:
 
 ## Problem to solve:
 
-The task is to find optimal robustly stabilizing state-feedback control law. The control inputs are computed using the gain matrix of the state-feedback control law. This matrix is designed to solve the semidefinite programming (SDP) of the convex optimization problem. The problem is formulated using the linear matrix inequalities (LMI). The infinity prediction horizon is considered. The controlled process is described using the linear state-space system with parametric uncertainties in the discrete-time domain given by:
+The task is to find an optimal robustly stabilizing state-feedback control law. The control inputs are computed using the gain matrix of the state-feedback control law. This matrix is designed to solve the semidefinite programming (SDP) of the convex optimization problem. The problem is formulated using linear matrix inequalities (LMI). The infinity prediction horizon is considered. The controlled process is described using the linear state-space system with parametric uncertainties in the discrete-time domain given by:
 
 x(t+Ts) = A x(t) + B u(t), x(0) = x0,
 y(t) = C x(t),
@@ -118,7 +118,7 @@ where
 
 * F(t) is (Nu)-times-(Nx)-dimensional gain matrix of robust MPC.
 
-The aim of control is to ensure the robust stability in the sense of Lyapunov and simultaneously minimize the quadratic cost function value:
+The aim of control is to ensure robust stability in the sense of Lyapunov and simultaneously minimize the quadratic cost function value:
 
 J(0 -> N) = sum_(t=0)^(N) ( x(t)' Wx x(t) + u(t)' Wu u(t) )
 
@@ -129,7 +129,7 @@ where
 * Wx        is the positively-semidefinite Nx-dimensional real-valued square matrix,
 * Wu        is the positively-definite Nu-dimensional real-valued square matrix.
 
-Presentation about MUP Toolbox can be downloaded here [ [How2use_mup.pdf] ](http://www.kirp.chtf.stuba.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
+A presentation about MUP Toolbox can be downloaded here [ [How2use_mup.pdf] ](www.uiam.sk/~oravec/mup/files/support/how2use_mup_r20160321.pdf).
 
 ## Implemented RMPC methods
 
@@ -148,11 +148,11 @@ MATLAB/Simulink RMPC_BLOCK enables to compute of online robust MPC control input
 
 There are five more alternative robust MPC design approaches:
 
-* nominal-system-optimization and addtional-control-input-saturation-based RMPC method (denoted by: NSO and ACIS),
-* nominal-system-optimization and weighted-addtional-control-input-saturation-based RMPC method (denoted by: NSO and WACIS),
+* nominal-system-optimization and additional-control-input-saturation-based RMPC method (denoted by: NSO and ACIS),
+* nominal-system-optimization and weighted-additional-control-input-saturation-based RMPC method (denoted by: NSO and WACIS),
 * nominal-system-optimization and saturation-dependent-Lyapunov-function-based RMPC method (denoted by: NSO and SDLF),
-* parameter-dependent-Lyapunov-function and addtional-control-input-saturation-based RMPC method (denoted by: PDLF and ACIS),
-* parameter-dependent-Lyapunov-function and weighted-addtional-control-input-saturation-based RMPC method (denoted by: PDLF and WACIS),
+* parameter-dependent-Lyapunov-function and additional-control-input-saturation-based RMPC method (denoted by: PDLF and ACIS),
+* parameter-dependent-Lyapunov-function and weighted-additional-control-input-saturation-based RMPC method (denoted by: PDLF and WACIS),
 
 and these approaches were published in the paper of BibTeX entry for use in LATEX with \usepackage{url}:
 
