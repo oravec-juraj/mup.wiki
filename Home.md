@@ -1,17 +1,17 @@
-# MUP R20230727
-*R20230727* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
+# MUP R20240813
+*R20240813* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
 *wiki20230727.1*
 
 ## MUP Description
 
-MUP is MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is a MATLAB/Simulink toolbox for online robust MPC design in LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
 ## MUP Citation
 
-MUP toolbox has been presented at American Control Conference, June 4-6 2014, in Portland, Oregon, USA:
+MUP toolbox has been presented at the American Control Conference, June 4-6 2014, in Portland, Oregon, USA:
 
 [Bakošová, M. - Oravec, J.: Robust Model Predictive Control of a Laboratory Two-Tank System. In Proc. of the American Control Conference, Portland, Oregon, USA, pp. 5242-5247, 2014. ](http://www.scopus.com/record/display.url?eid=2-s2.0-84905674570&origin=resultslist&sort=plf-f&src=s&st1=Robust+model+predictive+control+of+a+laboratory+two-tank+system&sid=269F40DE7F67A99BC39839ABD67F27BE.53bsOu7mi7A1NSY7fPJf1g%3a290&sot=b&sdt=b&sl=78&s=TITLE-ABS-KEY%28Robust+model+predictive+control+of+a+laboratory+two-tank+system%29&relpos=0&relpos=0&citeCnt=1&searchTerm=TITLE-ABS-KEY%28Robust+model+predictive+control+of+a+laboratory+two-tank+system%29)
 
@@ -37,7 +37,7 @@ BibTeX entry for use in LATEX with \usepackage{url}:
 
 ## MUP Disclaimer
 
-MUP toolbox is distributed under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl.html), but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. It is the user's responsibility in assessing the correctness of the theory and software implementation before putting it to use in their own research or exploiting the results commercially. We are, however, very happy to answer any questions and investigate any bug reports. 
+MUP toolbox is distributed under the GNU [General Public License (GPL)](http://www.gnu.org/licenses/gpl.html), but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. It is the user's responsibility to assess the correctness of the theory and software implementation before putting it to use in their own research or exploiting the results commercially. We are, however, very happy to answer any questions and investigate any bug reports. 
 
 ## MUP Localization
 
@@ -47,7 +47,7 @@ The software is recently localized into the following languages:
 
 ## MUP Compatibility
 
-The toolbox has been created in MATLAB/Simulink programming environment. It can be run in MATLAB 2014a - Simulink v8.3 and newer.
+The toolbox has been created in the MATLAB/Simulink programming environment. It can be run in MATLAB 2014a - Simulink v8.3 and newer.
 
 ## MUP Installation
 
@@ -57,7 +57,7 @@ To install the toolbox in a successful way, go through the following seven steps
 2. Unzip the package into the required home folder (e.g.: MATLAB/toolbox/mup).
 3. Run MATLAB.
 4. In the MATLAB menu use File/Set Path...
-5. Use button [Add with Subfolders...].
+5. Use the button [Add with Subfolders...].
 6. Find out the chosen home folder.
 7. Use the button [Save] to save the changes.
 
@@ -133,7 +133,7 @@ A presentation about MUP Toolbox can be downloaded here [ [How2use_mup.pdf] ](ww
 
 ## Implemented RMPC methods
 
-MATLAB/Simulink RMPC_BLOCK enables to compute of online robust MPC control input for a given system state. The controller is designed based on the following robust MPC design approaches:
+MATLAB/Simulink RMPC_BLOCK enables the computation of online robust MPC control input for a given system state. The controller is designed based on the following robust MPC design approaches:
 
 * [M. V. Kothare, V. Balakrishnan, M. Morari (1996): Robust Constrained Model Predictive Control Using Linear Matrix Inequalities. Automatica 32, 10, 1361-1379.](http://www.sciencedirect.com/science/article/pii/0005109896000635)
 * [F. A. Cuzzola, J. C. Geromel, M. Morari (2002): An Improved Approach for Constrained Robust Model Predictive Control, Automatica 38, 7, 1183-1189.](http://www.sciencedirect.com/science/article/pii/S0005109802000122)
