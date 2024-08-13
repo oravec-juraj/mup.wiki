@@ -1,7 +1,7 @@
 [ [HomeWiki] ](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ## changelog revision:
-*wiki20230727.1*
+*wiki20240813.1*
 
 We recommend you use the up-to-date version of the MUP toolbox.
 Therefore, install the current version from [download-page (releases)](https://github.com/oravec-juraj/mup/releases), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
@@ -16,8 +16,8 @@ https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
 ### improvements/changes:
 * complex compatibility update including: 
 >* (backward) compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* is ensured subject to MATLAB R2023a
-### fixed bugs:
-* fixed bug in *README*: updated URL linking to the current homepage
+>* license
+
 
 # [ MUP R20230727](https://github.com/oravec-juraj/mup/wiki/MUP_R20230727)
 
