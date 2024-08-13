@@ -17,7 +17,7 @@ https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
 * complex compatibility update including: 
 >* (backward) compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* is ensured subject to MATLAB R2019a - R2023a
 >* (backward) compatibility of the *SOFT-CON* module is ensured subject to MATLAB R2019a - R2023a
->* license
+>* license policy - *LICENSE*
 
 
 # [ MUP R20230727](https://github.com/oravec-juraj/mup/wiki/MUP_R20230727)
