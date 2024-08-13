@@ -8,6 +8,9 @@ Therefore, install the current version from [download-page (releases)](https://g
 ```
 tbxmanager update mup
 ```
+
+https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
+
 # [ MUP R20230727](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ### improvements/changes:
@@ -16,7 +19,15 @@ tbxmanager update mup
 ### fixed bugs:
 * fixed bug in *README*: updated URL linking to the current homepage
 
-# [ MUP R20210708](https://github.com/oravec-juraj/mup/wiki/Home)
+# [ MUP R20230727](https://github.com/oravec-juraj/mup/wiki/MUP_R20230727)
+
+### improvements/changes:
+* complex compatibility update including: 
+>* (backward) compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* is ensured subject to MATLAB R2023a
+### fixed bugs:
+* fixed bug in *README*: updated URL linking to the current homepage
+
+# [ MUP R20210708](https://github.com/oravec-juraj/mup/wiki/MUP_R20210708)
 
 ### improvements/changes:
 * complex compatibility update including: 
