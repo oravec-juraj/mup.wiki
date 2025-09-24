@@ -1,7 +1,7 @@
 [ [HomeWiki] ](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ## changelog revision:
-*wiki20240813.1*
+*wiki20250924.1*
 
 We recommend you use the up-to-date version of the MUP toolbox.
 Therefore, install the current version from [download-page (releases)](https://github.com/oravec-juraj/mup/releases), or update the toolbox using [tbxmanager](http://tbxmanager.com/):
@@ -50,7 +50,7 @@ https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
 
 ### fixed bugs:
 * fixed bug in *sdp_zhang* ("Zhang et al., 2013") and *wan_zhang* ("NSO and SDLF"), the former release was overwriting constraint on semidefiniteness of SDLF matrix (W>=0), but the feasibility check was correct
-* fixed bug in *feas_huang* ("Huang et al., 2011") and *feas_mao_huang* ("PDLF and WACIS"), the former release did not indicate the corresponding input index in feasibility check, but this bug in verbose mode had no impact on the validity of the feasibility check
+* fixed bug in *feas_huang* ("Huang et al., 2011") and *feas_mao_huang* ("PDLF and WACIS"), the former release did not indicate the corresponding input index in the feasibility check, but this bug in verbose mode had no impact on the validity of the feasibility check
 * fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because parameter *BETA* was assigned to their previous names ("WAN and HUANG", "MAO and HUANG")
 
 ### known bugs and limitations:
@@ -63,8 +63,8 @@ https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
 * fixed bug in robust MPC design SOFT-CON DEMO using RMPC_BLOCK.
 
 ### known bugs and limitations:
-* RMPC methods "Zhang et al. (2013)" and "NSO and SDLF" have a bug in SDP constraints, there is overwritten constraint on semidefiniteness of the SDLF matrix (W>=0), but the feasibility check is correct
-* feasibility check of RMPC methods "Huang et al. (2011)", "PDLF and WACIS" does not indicate the corresponding input index in feasibility check, but this bug in verbose mode has no impact on the validity of the feasibility check
+* RMPC methods "Zhang et al. (2013)" and "NSO and SDLF" have a bug in SDP constraints; there is an overwritten constraint on semidefiniteness of the SDLF matrix (W>=0), but the feasibility check is correct
+* feasibility check of RMPC methods "Huang et al. (2011)", "PDLF and WACIS" does not indicate the corresponding input index in the feasibility check, but this bug in verbose mode has no impact on the validity of the feasibility check
 * in *mup_rmpc_demo*, the parameter BETA is not assigned correctly to WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because ("WAN and HUANG", "MAO and HUANG") fixed bug in *mup_rmpc_demo* for WACIS-related alternative RMPC design methods: "NSO and WACIS", "PDLF and WACIS", because 
 
 # [ MUP r20160529](https://github.com/oravec-juraj/mup/wiki/MUP_r20160529)
@@ -94,8 +94,8 @@ Fixed in: MUP r20160529.
 # [ MUP r20160219](https://github.com/oravec-juraj/mup/wiki/MUP_r20160219)
 ### improvements/changes:
 * updated list of supported SDP solvers based on the list of YALMIP-supported SDP solvers.
-* extended features of RMPC block:
->* if feasibility check is enabled then export the current value of optimizer *GAMMA*,
+* extended features of the RMPC block:
+>* if feasibility check is enabled, then export the current value of optimizer *GAMMA*,
 >* export current value of *SOLVER-TIME*.
 * introduced the benchmark uncertain systems:
 >* benchmark of the paper [Kothare et al. (1996)](http://www.sciencedirect.com/science/article/pii/0005109896000635): *benchmark_kothare*,
@@ -119,7 +119,7 @@ Fixed in: MUP r20160529.
 >* adopted MATLAB/Simulink RMPC_BLOCK,
 >* adopted demos,
 * implemented simple self-test run by *muptest*.
-* updated mask of MATLAB/Simulink RMPC_BLOCK to open the MUP's homepage, when pushing the button HELP. If the page is not available, then the README file is opened.
+* updated mask of MATLAB/Simulink RMPC_BLOCK to open the MUP's homepage when pushing the button HELP. If the page is not available, then the README file is opened.
 * changed names of robust MPC methods:
 >* "Mao et Cao (2015)" renamed to "PDLF and ACIS".
 >* "Mao et Huang (2015)" renamed to "PDLF and WACIS".
@@ -132,8 +132,8 @@ Fixed in: MUP r20160529.
 
 ### known bugs and limitations:
 * when the control law is designed using RMPC methods *Cuzzola et al. (2002)* or *Ding et al. (2007)* then MUP toolbox may crash. Fixed in MUP r20160211.
-* when running *mup_rmpc_demo* then the MUP toolbox may crash when storing the data. Fixed in MUP r20160211.
-* when running *mup_rmpc_demo* considering the unconstrained control input, then the MUP toolbox may crash during control input saturation. Fixed in MUP r20160211.
+* when running *mup_rmpc_demo*, the MUP toolbox may crash when storing the data. Fixed in MUP r20160211.
+* when running *mup_rmpc_demo*, considering the unconstrained control input, then the MUP toolbox may crash during control input saturation. Fixed in MUP r20160211.
 * when plot RMPC trajectories using *rmpc_plot* then the MUP toolbox may crash. Fixed in MUP r20160211.
 
 # [ MUP r20150617](https://github.com/oravec-juraj/mup/wiki/MUP_r20150617)
@@ -145,7 +145,7 @@ Fixed in: MUP r20160529.
 >* added "Wan et Cao (2015)".
 >* added "Wan et Huang (2015)".
 >* added "Wan et Zhang (2015)".
-* updated YALMIP functions OPTIMIZE and VALUE, former SOLVESDP and DOUBLE, respectively. 
+* updated YALMIP functions OPTIMIZE and VALUE, formerly SOLVESDP and DOUBLE, respectively. 
 * extended features of CLI
 
 ### fixed bugs:
@@ -164,7 +164,7 @@ Fixed in: MUP r20160529.
 >* added "MOSEK".
 * extended features of CLI:
 >* enabled inline feasibility check,
->* removed *opt_$rmpc_name* for CLI RMPC design. Robust MPC is designed by *sdp_$rmpc_name* in both, CLI and in Simulink by *rmpc_block*.
+>* removed *opt_$rmpc_name* for CLI RMPC design. Robust MPC is designed by *sdp_$rmpc_name* in both CLI and in Simulink by *rmpc_block*.
 * extended *mup_rmpc_demo*
 * ensured backward compatibility of *mup_rmpcblock_init* and *mup_rmpcblock_demo* with MATLAB R2012a and R2011b using *mup_rmpcblock_demo_model_r2012a* and *mup_rmpcblock_demo_model_r2011b*.
 * ensured backwards compatibility of plotted figures using *rmpc_plot_r13b* with MATLAB R2013b and sooner.
@@ -176,8 +176,8 @@ Fixed in: MUP r20160529.
 ### known bugs and limitations:
 * RMPC method *Ding et al. (2007)* was implemented so that the time-invariant uncertainties were considered. Transformed for time-variant uncertainties in: MUP r20150616.
 * RMPC method Li et al. (2008) has a bug in the one-step-ahead policy of vertex assignment. Fixed in: MUP r20150616.
-* RMPC method Huang et al. (2011) has a bug in SDP constraints, there was a missing constraint related to the upper bounds of Lyapunov functions. Fixed in: MUP r20150616.
-* RMPC method Zhang et al. (2013) has a bug in SDP constraints, there was an incorrect index in SDLF assign. Fixed in: MUP r20150616.
+* RMPC method Huang et al. (2011) has a bug in SDP constraints; there was a missing constraint related to the upper bounds of Lyapunov functions. Fixed in: MUP r20150616.
+* RMPC method Zhang et al. (2013) has a bug in SDP constraints; there was an incorrect index in SDLF assign. Fixed in: MUP r20150616.
 
 # [ MUP v20141127](https://github.com/oravec-juraj/mup/wiki/MUP_v20141127)
 
@@ -221,4 +221,4 @@ Fixed in: MUP r20160529.
 # [ MUP v20130717 ](https://github.com/oravec-juraj/mup/wiki/MUP_v20130717)
 * initial version
 ### known bugs and limitations:
-* when "Feasibility check" = "enable" and "Robust MPC Approach" = "PDLF", then the feasibility check may return information about infeasible solution also in case the SDP was in fact feasible. Fixed in: MUP v20140530.
+* when "Feasibility check" = "enable" and "Robust MPC Approach" = "PDLF", then the feasibility check may return information about an infeasible solution even in case the SDP was in fact feasible. Fixed in: MUP v20140530.
