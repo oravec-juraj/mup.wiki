@@ -11,7 +11,7 @@ tbxmanager update mup
 
 https://github.com/oravec-juraj/mup/wiki/MUP_R20240813
 
-# [ MUP R20230727](https://github.com/oravec-juraj/mup/wiki/Home)
+# [ MUP R20240813](https://github.com/oravec-juraj/mup/wiki/Home)
 
 ### improvements/changes:
 * complex compatibility update including: 
