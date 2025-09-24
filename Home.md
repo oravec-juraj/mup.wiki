@@ -1,11 +1,11 @@
-# MUP R20240813
+# MUP R20250924
 *R20240813* [ [changelog] ](https://github.com/oravec-juraj/mup/wiki/changelog) [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block) [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli) [ [SOFT-CON] ](https://github.com/oravec-juraj/mup/wiki/SOFT-CON)
 
-*wiki20240813.1*
+*wiki20250924.1*
 
 ## MUP Description
 
-MUP is a MATLAB/Simulink toolbox for online robust MPC design in the LMI-framework. MUP toolbox represents an effective and user-friendly tool. Therefore it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
+MUP is a MATLAB/Simulink toolbox for online robust MPC design in the LMI framework. MUP toolbox represents an effective and user-friendly tool. Therefore, it is recommended to use the software for educational purposes. MUP is distributed in the hope that it will be useful, but without any warranty. Required dependencies are [YALMIP](http://users.isy.liu.se/johanl/yalmip/) and recommended solver is [SeDuMi](http://sedumi.ie.lehigh.edu/) or [Mosek](https://mosek.com/). They are not included in the toolbox.
 
 If you use the MUP toolbox, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
@@ -41,7 +41,7 @@ MUP toolbox is distributed under the GNU [General Public License (GPL)](http://w
 
 ## MUP Localization
 
-The software is recently localized into the following languages:
+The software has recently been localized into the following languages:
 
 * English
 
@@ -56,7 +56,7 @@ To install the toolbox in a successful way, go through the following seven steps
 1. Download the software package from the link: [download](https://github.com/oravec-juraj/mup/releases).
 2. Unzip the package into the required home folder (e.g.: MATLAB/toolbox/mup).
 3. Run MATLAB.
-4. In the MATLAB menu use File/Set Path...
+4. In the MATLAB menu, use File/Set Path...
 5. Use the button [Add with Subfolders...].
 6. Find out the chosen home folder.
 7. Use the button [Save] to save the changes.
@@ -180,7 +180,7 @@ and these approaches were published in the paper of BibTeX entry for use in LATE
 ## RMPC_BLOCK
 [ [RMPC_BLOCK] ](https://github.com/oravec-juraj/mup/wiki/rmpc_block)
 
-We developed MATLAB/Simulink block RMPC_BLOCK that enables the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of MATLAB R2021a (or later): 
+We developed MATLAB/Simulink block RMPC_BLOCK, that enables the design of RMPC in an efficient and user-friendly way. It can be initialized by typing in COMMAND-WINDOW of the MATLAB R2021a (or later): 
 ```
 mup_rmpcblock_init
 ```
@@ -201,8 +201,8 @@ More information can be found on the wiki page [RMPC_BLOCK](https://github.com/o
 ## RMPC Design using MATLAB CLI
 [ [MUP and CLI] ](https://github.com/oravec-juraj/mup/wiki/cli)
 
-MUP enables the design of RMPC also using MATLAB Command Line Interface (CLI). It enables to implementation of the RMPC design into the more complex control problems.
-To demonstrate robust MPC design using MATLAB CLI type in MATLAB COMMAND-WINDOW:
+MUP enables the design of RMPC also using MATLAB Command Line Interface (CLI). It enables the implementation of the RMPC design into the more complex control problems.
+To demonstrate robust MPC design using MATLAB CLI, type in MATLAB COMMAND-WINDOW:
 ```
 mup_rmpc_demo
 ```
@@ -210,7 +210,7 @@ More information can be found on the wiki page [MUP and CLI](https://github.com/
 
 ## SOFT-CON
 
-MUP toolbox has the module to implement LMI-based soft constraints on control inputs and system outputs. More information can be found using [SOFT-CON module homapge](https://github.com/oravec-juraj/mup/wiki/SOFT-CON).
+MUP toolbox has the module to implement LMI-based soft constraints on control inputs and system outputs. More information can be found using [SOFT-CON module homepage](https://github.com/oravec-juraj/mup/wiki/SOFT-CON).
 
 ## Benchmarks
 
